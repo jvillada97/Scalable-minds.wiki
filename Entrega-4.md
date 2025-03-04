@@ -2,7 +2,7 @@
 
 Integrante | Actividad
 -- | --
-Mateo Castaño | BFF Microservicio de Ingesta de imágenes (CQRS - Eventos)
+Mateo Castaño | BFF Microservicio de Ingesta de imágenes
 Maria Lucía Colorado | Microservicio y despliegue para ingesta de imágenes (CQRS - Eventos)
 Juan Camilo Villada |  Microservicio y despliegue para proveedores (CQRS - Eventos)
 Carlos Tiguaque |  Microservicio y despliegue para anonimización (CQRS - Eventos)
