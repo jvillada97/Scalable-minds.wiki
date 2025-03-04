@@ -1,3 +1,12 @@
+# Distribución de Actividades
+
+Integrante | Actividad
+-- | --
+Mateo Castaño | BFF Microservicio de Ingesta de imágenes (CQRS - Eventos)
+Maria Lucía Colorado | Microservicio y despliegue para ingesta de imágenes (CQRS - Eventos)
+Juan Camilo Villada |  Microservicio y despliegue para proveedores (CQRS - Eventos)
+Carlos Tiguaque |  Microservicio y despliegue para anonimización (CQRS - Eventos)
+
 # Escenarios de Calidad:
 
 Para la entrega 4 se trabajaron los siguientes escenarios:
@@ -14,12 +23,6 @@ Para la entrega 4 se trabajaron los siguientes escenarios:
 
 <img width="1619" alt="image" src="https://github.com/user-attachments/assets/3d9c91b3-3459-4283-a5c2-5174ce2eb166" />
 
+# Event Sourcing
 
-# Distribución de Actividades
-
-Integrante | Actividad
--- | --
-Mateo Castaño | BFF Microservicio de Ingesta de imágenes
-Maria Lucía Colorado | Microservicio y despliegue para ingesta de imágenes
-Juan Camilo Villada |  Microservicio y despliegue para proveedores
-Carlos Tiguaque |  Microservicio y despliegue para anonimización
+Implementamos Event Sourcing en la capa de datos para guardar todos los cambios como eventos inmutables. Esto nos permite reconstruir el estado en cualquier momento, auditar cambios y recuperar el sistema ante fallos. 
